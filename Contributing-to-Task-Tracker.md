@@ -17,4 +17,3 @@ Or maybe you are good with artwork, and have an idea for an improved logo, or a 
 Look into the issues and pull requests and help us purge old and out of date ones, respond to issues that are unclear to ask for clarification, or even just poke around and help fix inconsistencies with the style guide
 ### Share the application with people you know who might be able to use it. 
 The aim of this project is to help people stay on track and organized, and if it is in the hands of people who can use it to do that, then the project is a working as intended!
-### 
