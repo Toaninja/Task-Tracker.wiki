@@ -1,5 +1,6 @@
 # Documentation
 ## [Home](https://github.com/Toaninja/Task-Tracker/wiki)
+## [Getting Started](https://github.com/Toaninja/Task-Tracker/wiki/Getting-Started)
 ## [Contributing](https://github.com/Toaninja/Task-Tracker/wiki/Contributing-to-Task-Tracker)
 ## [Style Guide](Task-Tracker-Style-Guide)
 ## [Version History](Task-Tracker-Version-History)
