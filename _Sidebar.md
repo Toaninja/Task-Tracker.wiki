@@ -5,6 +5,7 @@
 ### [Style Guide](Task-Tracker-Style-Guide)
 ### [Version History](Task-Tracker-Version-History)
 ***
+## Internal Workings
 ### [Core](https://github.com/Toaninja/Task-Tracker/wiki/Core)
 ### [Service](https://github.com/Toaninja/Task-Tracker/wiki/Services)
 ### [Views](https://github.com/Toaninja/Task-Tracker/wiki/Views)
