@@ -19,6 +19,9 @@ Here is where you can find the documentation, as well as other helpful info and 
 
 
 ***
+
+
+## About the project
 This project was started originally as just a student homework tracker, and as I was writing documentation, I found that I could easily extend this into something that would be applicable to more than just my own situation as a student. As a result, the project morphed into a more general task tracking app that still had features that students would find useful, but could be broadly used. I am hoping to be able to potentially expand this into a project management app, or to at least some more advanced features for solo developers to take advantage of.
 
 
