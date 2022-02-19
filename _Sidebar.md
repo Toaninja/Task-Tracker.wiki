@@ -1,6 +1,6 @@
-# Sidebar!
+# Documentation!
 
-## Documentation
+## About the Project
 ### [Home](https://github.com/Toaninja/Task-Tracker/wiki)
 ### [Getting Started](https://github.com/Toaninja/Task-Tracker/wiki/Getting-Started)
 ### [Contributing](https://github.com/Toaninja/Task-Tracker/wiki/Contributing-to-Task-Tracker)
