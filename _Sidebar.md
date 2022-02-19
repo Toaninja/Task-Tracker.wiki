@@ -13,5 +13,8 @@
 ### [Views](https://github.com/Toaninja/Task-Tracker/wiki/Views)
 ### [Assets](https://github.com/Toaninja/Task-Tracker/wiki/Core)
 ***
+## Helpful Stuff
+[Data Binding](https://github.com/Toaninja/Task-Tracker/wiki/Data-Binding)
+***
 ### [Credits](https://github.com/Toaninja/Task-Tracker/wiki/Credits)
 
